@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+  <head>
+    <script type="text/javascript">
+var host = "directionwithintent.com";
+  if ((host == window.location.host) && (window.location.protocol != "https:"))
+    window.location.protocol = "https";
+</script>
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>A month after Tailwind folded into Shopify, Deno is folding into Cloudflare. • Direction With Intent</title>
+<meta name="description" content="Ryan Dahl announced the whole team is going, except this time the runtime itself stops too. They are not developing a separate runtime and hosting service…">
+<meta name="keywords" content="javascript, developer-tools, cloudflare">
+<link rel="canonical" href="https://directionwithintent.com/bearings/088-a-month-after-tailwind/">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A month after Tailwind folded into Shopify, Deno is folding into Cloudflare.">
+<meta name="twitter:description" content="Ryan Dahl announced the whole team is going, except this time the runtime itself stops too. They are not developing a separate runtime and hosting service…">
+<meta name="twitter:image" content="https://directionwithintent.com/notes/assets/088-a-month-after-tailwind/note-088-social.jpg">
+<meta name="twitter:image:alt" content="Deno is joining Cloudflare | Deno">
+<meta name="twitter:site" content="@nuvan">
+<meta name="twitter:creator" content="@nuvan">
+
+<!-- Open Graph -->
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A month after Tailwind folded into Shopify, Deno is folding into Cloudflare.">
+<meta property="og:description" content="Ryan Dahl announced the whole team is going, except this time the runtime itself stops too. They are not developing a separate runtime and hosting service…">
+<meta property="og:url" content="https://directionwithintent.com/bearings/088-a-month-after-tailwind/">
+<meta property="og:site_name" content="Direction With Intent">
+<meta property="og:image" content="https://directionwithintent.com/notes/assets/088-a-month-after-tailwind/note-088-social.jpg">
+<meta property="og:image:alt" content="Deno is joining Cloudflare | Deno">
+
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+
+
+
+<meta property="article:published_time" content="2026-10-09T18:33:00+01:00">
+
+
+<meta property="article:section" content="Bearings">
+<meta property="article:tag" content="javascript">
+<meta property="article:tag" content="developer-tools">
+<meta property="article:tag" content="cloudflare">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SocialMediaPosting",
+  "headline": "A month after Tailwind folded into Shopify, Deno is folding into Cloudflare.",
+  "description": "Ryan Dahl announced the whole team is going, except this time the runtime itself stops too. They are not developing a separate runtime and hosting service…",
+  "url": "https://directionwithintent.com/bearings/088-a-month-after-tailwind/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://directionwithintent.com/bearings/088-a-month-after-tailwind/"
+  },
+  "datePublished": "2026-10-09T18:33:00+01:00",
+  "author": {
+    "@type": "Person",
+    "name": "Nuno Valente"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://directionwithintent.com/notes/assets/088-a-month-after-tailwind/note-088-social.jpg",
+    "width": 1200,
+    "height": 627
+  },
+  "articleSection": "Bearings",
+  "inLanguage": "en",
+  "keywords": ["javascript","developer-tools","cloudflare"]
+}
+</script>
+
+
+
+<link href="https://directionwithintent.com/atom.xml" type="application/atom+xml" rel="alternate" title="Direction With Intent Atom Feed">
+<link href="https://directionwithintent.com/bearings/atom.xml" type="application/atom+xml" rel="alternate" title="Direction With Intent Bearings Feed">
+<link href="https://directionwithintent.com/sitemap.xml" type="application/xml" rel="sitemap" title="Sitemap">
+<link rel="shortcut icon" href="https://directionwithintent.com/favicon.png">
+
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="cleartype" content="on">
+<meta name="google" content="notranslate" />
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Oswald:wght@300;400;700&amp;display=swap">
+
+
+<link rel="stylesheet" href="https://directionwithintent.com/css/main.css?v=5e7f1e7215ba">
+
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    
+<script defer src="https://directionwithintent.com/js/menu.js"></script>
+<script defer src="https://directionwithintent.com/js/header_fader.js"></script>
+<script defer src="https://directionwithintent.com/js/smart-images.js"></script>
+
+
+
+
+    
+
+<header class="header absolute bottom-bordered note-header">
+    <div id="masthead-article">
+      <div class="inner-wrap">
+        <a href="https://directionwithintent.com" class="site-title black-logo" aria-label="Direction With Intent home">
+          <span class="visually-hidden">Direction With Intent home</span>
+        </a>
+        <nav aria-label="Main" class="menu-article floated">
+          <ul>
+            
+            
+            
+              <li class="nav-links">
+                <a class="black" href="https://directionwithintent.com/software-engineering/">Software Engineering</a>
+              </li>
+            
+              <li class="nav-links">
+                <a class="black" href="https://directionwithintent.com/product/">Product</a>
+              </li>
+            
+              <li class="nav-links">
+                <a class="black" href="https://directionwithintent.com/opinion/">Opinion</a>
+              </li>
+            
+            
+              <li class="nav-links is-feature">
+                <a class="black" href="https://directionwithintent.com/bearings/">Bearings</a>
+              </li>
+            
+            
+            
+              <li class="nav-links is-archive">
+                <a class="black" href="https://directionwithintent.com/mvjournal/">MV Journal</a>
+              </li>
+            
+            <li class="nav-trigger">
+              <button type="button"
+                      class="js-menu-trigger sliding-menu-button-article black"
+                      aria-label="Open menu"
+                      aria-controls="slided"
+                      aria-expanded="false">
+                <span aria-hidden="true">&#9776;</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+</header>
+
+<nav id="slided" aria-label="Browse" class="js-menu sliding-menu-content">
+    <button type="button"
+            class="js-menu-trigger sliding-menu-button menulines-button x2"
+            aria-label="Close menu"
+            aria-controls="slided"
+            aria-expanded="false">
+    <span class="menulines white-cross" aria-hidden="true"></span>
+    </button>
+  <ul class="menu-item">
+    
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/software-engineering/" class="title">Software Engineering</a>
+        
+      </li>
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/product/" class="title">Product</a>
+        
+      </li>
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/opinion/" class="title">Opinion</a>
+        
+      </li>
+    
+    
+    <li class="is-feature">
+      <a href="https://directionwithintent.com/bearings/" class="title">Bearings</a>
+      <p class="excerpt">Signals, observations and ideas for finding direction.</p>
+    </li>
+    
+    
+    
+    <li class="is-archive">
+      <a href="https://directionwithintent.com/mvjournal/" class="title">MV Journal</a>
+    </li>
+    
+    <li>
+      <a href="https://directionwithintent.com/writing/" class="title">All Writing</a>
+      <p class="excerpt">Everything published, grouped by year.</p>
+    </li>
+    <li class="is-utility">
+      <a href="https://directionwithintent.com/about/" class="title">About</a>
+      <p class="excerpt">About Nuno Valente and Direction With Intent.</p>
+    </li>
+  </ul>
+</nav>
+
+<div class="js-menu-screen menu-screen"></div>
+
+
+
+<div id="page-wrapper">
+  <!--[if lt IE 9]><div class="upgrade notice-danger"><strong>Your browser is quite old!</strong> Why not <a href="http://whatbrowser.org/">upgrade to a newer one</a> to better enjoy this site?</div><![endif]-->
+
+  <div id="main" role="main" class="note-page">
+  <article class="wrap note-page__wrap" itemscope itemtype="https://schema.org/SocialMediaPosting">
+    <h1 class="visually-hidden" itemprop="headline">Bearing</h1>
+    <header class="note-page__header">
+      <p id="main-content" class="note-page__eyebrow" tabindex="-1">Bearing</p>
+      <time itemprop="datePublished" datetime="2026-10-09T18:33:00+01:00">09 October 2026 · 18:33</time>
+    </header>
+
+    
+    <div class="note-page__content" itemprop="articleBody">
+      <p>A month after Tailwind folded into Shopify, Deno is folding into Cloudflare. Ryan Dahl announced the whole team is going, except this time the runtime itself stops too.</p>
+
+<p>They are not developing a separate runtime and hosting service anymore. The effort goes into Cloudflare’s Workers and Durable Objects model, and Dahl’s new project, celld, is already built on Workers, so the direction was decided before the deal landed.</p>
+
+<p>One more year of monthly bug and security releases for the Deno runtime, then development ends. It stays open source, so pick it up if you want. Deno Deploy gets six months before it shuts down, with migration help for paying customers moving to Workers. JSR survives, its infrastructure moving to Cloudflare. The man who built Node, then built Deno to fix Node, is now telling you to deploy on somebody else’s network.</p>
+
+<p>celld coordinates entirely through an S3-compatible bucket, no control plane, no consensus service, which is the same write-ahead-log-on-S3 pattern Cursor’s Continuity post made fashionable this year. It is still shaking out: celld’s own changelog a couple of days ago fixed a bug where a torn WAL header on crash made it skip commits. Durable, distributed, no leader election, until the log itself needs recovering.</p>
+
+<p>Durable Objects give an agent harness cheap serverless execution, persistent state and WebSockets in one place, and that is what Dahl says he is most excited to work on now. Runtimes used to be the fight. Increasingly it is just whose infrastructure your agents end up running on.</p>
+
+    </div>
+    
+
+    
+
+    
+    
+    <section class="note-page__source" aria-label="Shared source">
+      
+
+
+
+
+
+
+
+<a class="note-source note-source--with-image" href="https://deno.com/blog/cloudflare">
+
+  
+  <span class="note-source__image">
+    <img src="https://directionwithintent.com/notes/assets/088-a-month-after-tailwind/note-088-de04fd95d927945b.webp"
+         alt=""
+         role="presentation"
+         width="1230"
+         height="644"
+         loading="lazy" decoding="async">
+  </span>
+  
+  <span class="note-source__content">
+    <strong>Deno is joining Cloudflare | Deno</strong>
+    <span>Putting ourselves in the best place to build the future of the web</span>
+    <small>Deno</small>
+  </span>
+  
+  <span class="note-source__open" aria-hidden="true">↗</span>
+  
+
+</a>
+
+
+    </section>
+    
+
+    
+    <ul class="note-tags" aria-label="Topics">
+      <li>#javascript</li><li>#developer-tools</li><li>#cloudflare</li>
+    </ul>
+    
+
+    
+<nav class="note-navigation" aria-label="Bearing navigation">
+  
+  <a class="note-navigation__link note-navigation__link--previous" rel="prev" href="/bearings/085-mistral-named-its-new/">
+    <span class="note-navigation__direction">Previous bearing</span>
+    <span class="note-navigation__excerpt">Mistral named its new frontier model le Chonk. Officially. The paper says Mistral Large 4, the launch page sa…</span>
+  </a>
+  
+  
+  <a class="note-navigation__link note-navigation__link--next" rel="next" href="/bearings/091-margaret-hamilton-died-on/">
+    <span class="note-navigation__direction">Next bearing</span>
+    <span class="note-navigation__excerpt">Margaret Hamilton died on September 30th, at 90. I call myself a software engineer partly because of her, and…</span>
+  </a>
+  
+</nav>
+
+
+
+    <footer class="note-page__footer">
+      <a href="https://directionwithintent.com/bearings/">← <span>All Bearings</span></a>
+    </footer>
+  </article>
+</div>
+
+
+  <footer role="contentinfo" id="site-footer">
+	
+	
+	<nav aria-label="Sections" class="menu bottom-menu">
+		<ul class="footer-nav">
+			
+			
+				<li>
+					<a href="https://directionwithintent.com/software-engineering/">Software Engineering</a>
+				</li>
+			
+				<li>
+					<a href="https://directionwithintent.com/product/">Product</a>
+				</li>
+			
+				<li>
+					<a href="https://directionwithintent.com/opinion/">Opinion</a>
+				</li>
+			
+			
+			<li class="is-feature">
+				<a href="https://directionwithintent.com/bearings/">Bearings</a>
+			</li>
+			
+			
+			
+				<li class="is-archive">
+					<a href="https://directionwithintent.com/mvjournal/">MV Journal</a>
+				</li>
+			
+			<li class="is-archive">
+				<a href="https://directionwithintent.com/writing/">All Writing</a>
+			</li>
+			<li class="is-archive">
+				<a href="https://directionwithintent.com/about/">About</a>
+			</li>
+			<li class="is-feed">
+				<a href="https://directionwithintent.com/atom.xml">RSS</a>
+			</li>
+			
+			<li class="is-feed">
+				<a href="https://directionwithintent.com/bearings/atom.xml">Bearings RSS</a>
+			</li>
+			
+		</ul>
+	</nav><!-- /.bottom-menu -->
+	
+	<p class="copyright">&#169; 2026 <a href="https://directionwithintent.com">Direction With Intent - Think Through. Execute.</a>.</p>
+</footer>
+
+</div>
+
+  </body>
+</html>

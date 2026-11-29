@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+  <head>
+    <script type="text/javascript">
+var host = "directionwithintent.com";
+  if ((host == window.location.host) && (window.location.protocol != "https:"))
+    window.location.protocol = "https";
+</script>
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>Code does not wear company colours • Direction With Intent</title>
+<meta name="description" content="After a few projects and some nasty burns, eventually, any engineer understands that the code doesn’t care. It will compile, or it will be interpreted, it wi...">
+<meta name="keywords" content="software-design, naming, maintainability">
+<link rel="canonical" href="https://directionwithintent.com/software-engineering/the-code-does-not-wear-company-colors/">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Code does not wear company colours">
+<meta name="twitter:description" content="After a few projects and some nasty burns, eventually, any engineer understands that the code doesn’t care. It will compile, or it will be interpreted, it wi...">
+<meta name="twitter:image" content="https://directionwithintent.com/images/jruby_1600x800-social.jpg">
+<meta name="twitter:image:alt" content="Code does not wear company colours">
+<meta name="twitter:site" content="@nuvan">
+<meta name="twitter:creator" content="@nuvan">
+
+<!-- Open Graph -->
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Code does not wear company colours">
+<meta property="og:description" content="After a few projects and some nasty burns, eventually, any engineer understands that the code doesn’t care. It will compile, or it will be interpreted, it wi...">
+<meta property="og:url" content="https://directionwithintent.com/software-engineering/the-code-does-not-wear-company-colors/">
+<meta property="og:site_name" content="Direction With Intent">
+<meta property="og:image" content="https://directionwithintent.com/images/jruby_1600x800-social.jpg">
+<meta property="og:image:alt" content="Code does not wear company colours">
+
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+
+
+
+<meta property="article:published_time" content="2020-11-12T00:00:00+00:00">
+
+
+<meta property="article:section" content="software-engineering">
+<meta property="article:tag" content="software-design">
+<meta property="article:tag" content="naming">
+<meta property="article:tag" content="maintainability">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Code does not wear company colours",
+  "description": "After a few projects and some nasty burns, eventually, any engineer understands that the code doesn’t care. It will compile, or it will be interpreted, it wi...",
+  "url": "https://directionwithintent.com/software-engineering/the-code-does-not-wear-company-colors/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://directionwithintent.com/software-engineering/the-code-does-not-wear-company-colors/"
+  },
+  "datePublished": "2020-11-12T00:00:00+00:00",
+  "author": {
+    "@type": "Person",
+    "name": "Nuno Valente"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://directionwithintent.com/images/jruby_1600x800-social.jpg",
+    "width": 1200,
+    "height": 600
+  },
+  "articleSection": "software-engineering",
+  "inLanguage": "en",
+  "keywords": ["software-design","naming","maintainability"]
+}
+</script>
+
+
+
+<link href="https://directionwithintent.com/atom.xml" type="application/atom+xml" rel="alternate" title="Direction With Intent Atom Feed">
+<link href="https://directionwithintent.com/bearings/atom.xml" type="application/atom+xml" rel="alternate" title="Direction With Intent Bearings Feed">
+<link href="https://directionwithintent.com/sitemap.xml" type="application/xml" rel="sitemap" title="Sitemap">
+<link rel="shortcut icon" href="https://directionwithintent.com/favicon.png">
+
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="cleartype" content="on">
+<meta name="google" content="notranslate" />
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Oswald:wght@300;400;700&amp;display=swap">
+
+
+<link rel="stylesheet" href="https://directionwithintent.com/css/main.css?v=5e7f1e7215ba">
+
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    
+<script defer src="https://directionwithintent.com/js/menu.js"></script>
+<script defer src="https://directionwithintent.com/js/header_fader.js"></script>
+<script defer src="https://directionwithintent.com/js/smart-images.js"></script>
+
+
+
+
+    
+
+<header class="header absolute transparent naver">
+    <div id="masthead-article">
+      <div class="inner-wrap">
+        <a href="https://directionwithintent.com" class="site-title white-logo" aria-label="Direction With Intent home">
+          <span class="visually-hidden">Direction With Intent home</span>
+        </a>
+        <nav aria-label="Main" class="menu-article floated">
+          <ul>
+            
+            
+            
+              <li class="nav-links">
+                <a href="https://directionwithintent.com/software-engineering/">Software Engineering</a>
+              </li>
+            
+              <li class="nav-links">
+                <a href="https://directionwithintent.com/product/">Product</a>
+              </li>
+            
+              <li class="nav-links">
+                <a href="https://directionwithintent.com/opinion/">Opinion</a>
+              </li>
+            
+            
+              <li class="nav-links is-feature">
+                <a href="https://directionwithintent.com/bearings/">Bearings</a>
+              </li>
+            
+            
+            
+              <li class="nav-links is-archive">
+                <a href="https://directionwithintent.com/mvjournal/">MV Journal</a>
+              </li>
+            
+            <li class="nav-trigger">
+              <button type="button"
+                      class="js-menu-trigger sliding-menu-button-article white"
+                      aria-label="Open menu"
+                      aria-controls="slided"
+                      aria-expanded="false">
+                <span aria-hidden="true">&#9776;</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+</header>
+
+<nav id="slided" aria-label="Browse" class="js-menu sliding-menu-content">
+    <button type="button"
+            class="js-menu-trigger sliding-menu-button menulines-button x2"
+            aria-label="Close menu"
+            aria-controls="slided"
+            aria-expanded="false">
+    <span class="menulines white-cross" aria-hidden="true"></span>
+    </button>
+  <ul class="menu-item">
+    
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/software-engineering/" class="title">Software Engineering</a>
+        
+      </li>
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/product/" class="title">Product</a>
+        
+      </li>
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/opinion/" class="title">Opinion</a>
+        
+      </li>
+    
+    
+    <li class="is-feature">
+      <a href="https://directionwithintent.com/bearings/" class="title">Bearings</a>
+      <p class="excerpt">Signals, observations and ideas for finding direction.</p>
+    </li>
+    
+    
+    
+    <li class="is-archive">
+      <a href="https://directionwithintent.com/mvjournal/" class="title">MV Journal</a>
+    </li>
+    
+    <li>
+      <a href="https://directionwithintent.com/writing/" class="title">All Writing</a>
+      <p class="excerpt">Everything published, grouped by year.</p>
+    </li>
+    <li class="is-utility">
+      <a href="https://directionwithintent.com/about/" class="title">About</a>
+      <p class="excerpt">About Nuno Valente and Direction With Intent.</p>
+    </li>
+  </ul>
+</nav>
+
+<div class="js-menu-screen menu-screen"></div>
+
+
+
+<div id="page-wrapper">
+  <!--[if lt IE 9]><div class="upgrade notice-danger"><strong>Your browser is quite old!</strong> Why not <a href="http://whatbrowser.org/">upgrade to a newer one</a> to better enjoy this site?</div><![endif]-->
+
+  
+  <div class="page-lead">
+    <img src="https://directionwithintent.com/images/jruby_1600x800.webp" alt="Code does not wear company colours" class="feature-image" width="1600" height="800" srcset="https://directionwithintent.com/images/responsive/jruby_1600x800-480w-8363bd17b10f.webp 480w, https://directionwithintent.com/images/responsive/jruby_1600x800-640w-8363bd17b10f.webp 640w, https://directionwithintent.com/images/responsive/jruby_1600x800-800w-8363bd17b10f.webp 800w, https://directionwithintent.com/images/responsive/jruby_1600x800-960w-8363bd17b10f.webp 960w, https://directionwithintent.com/images/responsive/jruby_1600x800-1280w-8363bd17b10f.webp 1280w, https://directionwithintent.com/images/jruby_1600x800.webp 1600w" sizes="(max-width: 479px) 100vw, (min-width: 1000px) max(100vw, 800px), max(100vw, 600px)" fetchpriority="high">
+
+  </div>
+
+
+<div id="article-wrapper">
+<div id="main" role="main">
+	<article class="wrap" itemscope itemtype="http://schema.org/Article">
+		<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="https://directionwithintent.com">Home</a> <span class="divider">/</span> <a href="https://directionwithintent.com/software-engineering/">Software engineering</a> <span class="divider">/</span>
+</nav><!-- /.breadcrumbs -->
+		<div class="page-title">
+			<h1 id="main-content" tabindex="-1">Code does not wear company colours</h1>
+		</div>
+		<div class="inner-wrap">
+			
+			
+			<div class="toc" aria-hidden="true"></div><!-- /.toc layout slot -->
+			
+			<div id="content" class="page-content" itemprop="articleBody">
+				<p>After a few projects and some nasty burns, eventually, any engineer understands that the code doesn’t care. It will compile, or it will be interpreted, it will run, and it will fail or succeed, but in the end, it will not care.</p>
+
+<p>If you’ve been out and about in the community, you’ll probably read or listen something along the lines:</p>
+
+<p><a href="https://groups.google.com/g/mailing.freebsd.hackers/c/DylcvbPzW5g?pli=1">“It is not X programming language job to stop you from shooting your foot. If you so choose to do so, then it is X programming language job to deliver Mr Bullet to Mr Foot in the most efficient way it knows.”</a><sup id="fnref:1" role="doc-noteref"><a href="#fn:1" class="footnote" rel="footnote">1</a></sup></p>
+
+<p>Code will do what is programmed to do, but it really doesn’t care.</p>
+
+<p>So, when your sprinkle your company name, that you value so much, on variables, classes, components, agents and even on your bare metal machines (Use the Cloud Luke), code still doesn’t care. It will not read clearer, run faster nor debug quicker even if you try to dress it with your company colours.</p>
+
+<p>And up to this point, you think that I’m right but not adding much. You do know that code doesn’t care and singularity is far ahead. So why should you bother with names…and why this rambling?</p>
+
+<p>Well, I’ll end it with a word: Rebranding.</p>
+
+<p>Drop’s the mic and leaves the building.</p>
+
+<div class="footnotes" role="doc-endnotes">
+  <ol>
+    <li id="fn:1">
+      <p>You can find Terry Lambert’s original quote within the linked thread. <a href="#fnref:1" class="reversefootnote" role="doc-backlink">&#8617;</a></p>
+    </li>
+  </ol>
+</div>
+
+				
+<nav class="article-navigation" aria-label="Article navigation" data-navigation-stream="writing">
+	
+	<a class="article-navigation__link article-navigation__link--previous" rel="prev" href="/product/on-diderots-effect-applications/">
+		<span class="article-navigation__direction">Previous article</span>
+		<span class="article-navigation__title">On Diderot's Effect Applications</span>
+	</a>
+	
+	
+	<a class="article-navigation__link article-navigation__link--next" rel="next" href="/opinion/learning-path-vs-discovery-exploration/">
+		<span class="article-navigation__direction">Next article</span>
+		<span class="article-navigation__title">Learning Path vs Discovery and Exploration</span>
+	</a>
+	
+</nav>
+
+
+				
+<section class="related-articles" aria-labelledby="related-articles-heading" data-related-stream="writing">
+	<h2 id="related-articles-heading">Related articles</h2>
+	<ul class="related-articles__list">
+		
+		<li class="related-articles__item">
+			<a class="related-articles__link" href="/software-engineering/finding-wally-in-your-code/">
+				<span class="related-articles__meta">Software Engineering · August 28, 2026</span>
+				<span class="related-articles__title">Are You Still Looking for Wallys in Your Code?</span>
+			</a>
+		</li>
+		
+		<li class="related-articles__item">
+			<a class="related-articles__link" href="/software-engineering/jruby-jvm-encoding-flags/">
+				<span class="related-articles__meta">Software Engineering · February 1, 2013</span>
+				<span class="related-articles__title">JRuby / JVM encoding flags</span>
+			</a>
+		</li>
+		
+		<li class="related-articles__item">
+			<a class="related-articles__link" href="/product/hortator/">
+				<span class="related-articles__meta">Product · September 13, 2020</span>
+				<span class="related-articles__title">Hortator, an Antiquity word for the modern times</span>
+			</a>
+		</li>
+		
+	</ul>
+</section>
+
+
+				<footer class="page-footer">
+					<div class="footer-separator"></div>
+					
+
+
+<div class="author-content">
+	<p class="author-name">Written by <span itemprop="author">Nuno Valente</span></p>
+	<p class="author-bio"></p>
+</div><!-- ./author-content -->
+					<div class="article-meta">
+	<p class="publish-date">Published <time datetime="2020-11-12T00:00:00+00:00" itemprop="datePublished">November 12, 2020</time></p>
+</div><!-- /.article-meta -->
+
+				</footer><!-- /.footer -->
+				<aside>
+					
+				</aside>
+			</div><!-- /.content -->
+		</div><!-- /.inner-wrap -->
+	</article><!-- ./wrap -->
+</div><!-- /#main -->
+</div>
+
+
+  <footer role="contentinfo" id="site-footer">
+	
+	
+	<nav aria-label="Sections" class="menu bottom-menu">
+		<ul class="footer-nav">
+			
+			
+				<li>
+					<a href="https://directionwithintent.com/software-engineering/">Software Engineering</a>
+				</li>
+			
+				<li>
+					<a href="https://directionwithintent.com/product/">Product</a>
+				</li>
+			
+				<li>
+					<a href="https://directionwithintent.com/opinion/">Opinion</a>
+				</li>
+			
+			
+			<li class="is-feature">
+				<a href="https://directionwithintent.com/bearings/">Bearings</a>
+			</li>
+			
+			
+			
+				<li class="is-archive">
+					<a href="https://directionwithintent.com/mvjournal/">MV Journal</a>
+				</li>
+			
+			<li class="is-archive">
+				<a href="https://directionwithintent.com/writing/">All Writing</a>
+			</li>
+			<li class="is-archive">
+				<a href="https://directionwithintent.com/about/">About</a>
+			</li>
+			<li class="is-feed">
+				<a href="https://directionwithintent.com/atom.xml">RSS</a>
+			</li>
+			
+			<li class="is-feed">
+				<a href="https://directionwithintent.com/bearings/atom.xml">Bearings RSS</a>
+			</li>
+			
+		</ul>
+	</nav><!-- /.bottom-menu -->
+	
+	<p class="copyright">&#169; 2026 <a href="https://directionwithintent.com">Direction With Intent - Think Through. Execute.</a>.</p>
+</footer>
+
+</div>
+
+  </body>
+</html>

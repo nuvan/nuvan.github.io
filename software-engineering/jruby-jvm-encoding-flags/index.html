@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb#">
+  <head>
+    <script type="text/javascript">
+var host = "directionwithintent.com";
+  if ((host == window.location.host) && (window.location.protocol != "https:"))
+    window.location.protocol = "https";
+</script>
+<meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>JRuby / JVM encoding flags • Direction With Intent</title>
+<meta name="description" content="Once upon a time, I was developing a couple of extensions for Logstash.">
+<meta name="keywords" content="jruby, debugging, character-encoding">
+<link rel="canonical" href="https://directionwithintent.com/software-engineering/jruby-jvm-encoding-flags/">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JRuby / JVM encoding flags">
+<meta name="twitter:description" content="Once upon a time, I was developing a couple of extensions for Logstash.">
+<meta name="twitter:image" content="https://directionwithintent.com/images/jruby_1600x800-social.jpg">
+<meta name="twitter:image:alt" content="JRuby / JVM encoding flags">
+<meta name="twitter:site" content="@nuvan">
+<meta name="twitter:creator" content="@nuvan">
+
+<!-- Open Graph -->
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="JRuby / JVM encoding flags">
+<meta property="og:description" content="Once upon a time, I was developing a couple of extensions for Logstash.">
+<meta property="og:url" content="https://directionwithintent.com/software-engineering/jruby-jvm-encoding-flags/">
+<meta property="og:site_name" content="Direction With Intent">
+<meta property="og:image" content="https://directionwithintent.com/images/jruby_1600x800-social.jpg">
+<meta property="og:image:alt" content="JRuby / JVM encoding flags">
+
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+
+
+
+<meta property="article:published_time" content="2013-02-01T00:00:00+00:00">
+
+
+<meta property="article:section" content="software-engineering">
+<meta property="article:tag" content="jruby">
+<meta property="article:tag" content="debugging">
+<meta property="article:tag" content="character-encoding">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "JRuby / JVM encoding flags",
+  "description": "Once upon a time, I was developing a couple of extensions for Logstash.",
+  "url": "https://directionwithintent.com/software-engineering/jruby-jvm-encoding-flags/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://directionwithintent.com/software-engineering/jruby-jvm-encoding-flags/"
+  },
+  "datePublished": "2013-02-01T00:00:00+00:00",
+  "author": {
+    "@type": "Person",
+    "name": "Nuno Valente"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://directionwithintent.com/images/jruby_1600x800-social.jpg",
+    "width": 1200,
+    "height": 600
+  },
+  "articleSection": "software-engineering",
+  "inLanguage": "en",
+  "keywords": ["jruby","debugging","character-encoding"]
+}
+</script>
+
+
+
+<link href="https://directionwithintent.com/atom.xml" type="application/atom+xml" rel="alternate" title="Direction With Intent Atom Feed">
+<link href="https://directionwithintent.com/bearings/atom.xml" type="application/atom+xml" rel="alternate" title="Direction With Intent Bearings Feed">
+<link href="https://directionwithintent.com/sitemap.xml" type="application/xml" rel="sitemap" title="Sitemap">
+<link rel="shortcut icon" href="https://directionwithintent.com/favicon.png">
+
+<meta name="HandheldFriendly" content="True">
+<meta name="MobileOptimized" content="320">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="cleartype" content="on">
+<meta name="google" content="notranslate" />
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Oswald:wght@300;400;700&amp;display=swap">
+
+
+<link rel="stylesheet" href="https://directionwithintent.com/css/main.css?v=5e7f1e7215ba">
+
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    
+<script defer src="https://directionwithintent.com/js/menu.js"></script>
+<script defer src="https://directionwithintent.com/js/header_fader.js"></script>
+<script defer src="https://directionwithintent.com/js/smart-images.js"></script>
+
+
+
+
+    
+
+<header class="header absolute transparent naver">
+    <div id="masthead-article">
+      <div class="inner-wrap">
+        <a href="https://directionwithintent.com" class="site-title white-logo" aria-label="Direction With Intent home">
+          <span class="visually-hidden">Direction With Intent home</span>
+        </a>
+        <nav aria-label="Main" class="menu-article floated">
+          <ul>
+            
+            
+            
+              <li class="nav-links">
+                <a href="https://directionwithintent.com/software-engineering/">Software Engineering</a>
+              </li>
+            
+              <li class="nav-links">
+                <a href="https://directionwithintent.com/product/">Product</a>
+              </li>
+            
+              <li class="nav-links">
+                <a href="https://directionwithintent.com/opinion/">Opinion</a>
+              </li>
+            
+            
+              <li class="nav-links is-feature">
+                <a href="https://directionwithintent.com/bearings/">Bearings</a>
+              </li>
+            
+            
+            
+              <li class="nav-links is-archive">
+                <a href="https://directionwithintent.com/mvjournal/">MV Journal</a>
+              </li>
+            
+            <li class="nav-trigger">
+              <button type="button"
+                      class="js-menu-trigger sliding-menu-button-article white"
+                      aria-label="Open menu"
+                      aria-controls="slided"
+                      aria-expanded="false">
+                <span aria-hidden="true">&#9776;</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+</header>
+
+<nav id="slided" aria-label="Browse" class="js-menu sliding-menu-content">
+    <button type="button"
+            class="js-menu-trigger sliding-menu-button menulines-button x2"
+            aria-label="Close menu"
+            aria-controls="slided"
+            aria-expanded="false">
+    <span class="menulines white-cross" aria-hidden="true"></span>
+    </button>
+  <ul class="menu-item">
+    
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/software-engineering/" class="title">Software Engineering</a>
+        
+      </li>
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/product/" class="title">Product</a>
+        
+      </li>
+    
+      <li>
+            
+          
+        <a href="https://directionwithintent.com/opinion/" class="title">Opinion</a>
+        
+      </li>
+    
+    
+    <li class="is-feature">
+      <a href="https://directionwithintent.com/bearings/" class="title">Bearings</a>
+      <p class="excerpt">Signals, observations and ideas for finding direction.</p>
+    </li>
+    
+    
+    
+    <li class="is-archive">
+      <a href="https://directionwithintent.com/mvjournal/" class="title">MV Journal</a>
+    </li>
+    
+    <li>
+      <a href="https://directionwithintent.com/writing/" class="title">All Writing</a>
+      <p class="excerpt">Everything published, grouped by year.</p>
+    </li>
+    <li class="is-utility">
+      <a href="https://directionwithintent.com/about/" class="title">About</a>
+      <p class="excerpt">About Nuno Valente and Direction With Intent.</p>
+    </li>
+  </ul>
+</nav>
+
+<div class="js-menu-screen menu-screen"></div>
+
+
+
+<div id="page-wrapper">
+  <!--[if lt IE 9]><div class="upgrade notice-danger"><strong>Your browser is quite old!</strong> Why not <a href="http://whatbrowser.org/">upgrade to a newer one</a> to better enjoy this site?</div><![endif]-->
+
+  
+  <div class="page-lead">
+    <img src="https://directionwithintent.com/images/jruby_1600x800.webp" alt="JRuby / JVM encoding flags" class="feature-image" width="1600" height="800" srcset="https://directionwithintent.com/images/responsive/jruby_1600x800-480w-8363bd17b10f.webp 480w, https://directionwithintent.com/images/responsive/jruby_1600x800-640w-8363bd17b10f.webp 640w, https://directionwithintent.com/images/responsive/jruby_1600x800-800w-8363bd17b10f.webp 800w, https://directionwithintent.com/images/responsive/jruby_1600x800-960w-8363bd17b10f.webp 960w, https://directionwithintent.com/images/responsive/jruby_1600x800-1280w-8363bd17b10f.webp 1280w, https://directionwithintent.com/images/jruby_1600x800.webp 1600w" sizes="(max-width: 479px) 100vw, (min-width: 1000px) max(100vw, 800px), max(100vw, 600px)" fetchpriority="high">
+
+  </div>
+
+
+<div id="article-wrapper">
+<div id="main" role="main">
+	<article class="wrap" itemscope itemtype="http://schema.org/Article">
+		<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="https://directionwithintent.com">Home</a> <span class="divider">/</span> <a href="https://directionwithintent.com/software-engineering/">Software engineering</a> <span class="divider">/</span>
+</nav><!-- /.breadcrumbs -->
+		<div class="page-title">
+			<h1 id="main-content" tabindex="-1">JRuby / JVM encoding flags</h1>
+		</div>
+		<div class="inner-wrap">
+			
+			
+			<div class="toc" aria-hidden="true"></div><!-- /.toc layout slot -->
+			
+			<div id="content" class="page-content" itemprop="articleBody">
+				<p>Once upon a time, I was developing a couple of extensions for <a href="http://logstash.net/">Logstash</a>.</p>
+
+<p>One of my input extensions connected to a SQLServer via JDBC driver and it all worked fine in my OSX machine. But then, an evil Red Hat Enterprise server appeared, took over the control of my processes and started to mess with all of my good JVM configurations (some of them, I didn’t even know that they existed).</p>
+
+<p>After some suffering, anger and hunger that all debugging processes bring, I’ve found an ancient JVM flag that my evil Red Hat server changed, just to see me cry, after several bad relationships with an assorted number of encodings.</p>
+
+<p>sun.io.unicode.encoding=UnicodeBig (good OSX)</p>
+
+<p>sun.io.unicode.encoding=UnicodeLittle ( evil Red Hat)</p>
+
+<p>Loading up my JVM with -J-Dsun.io.unicode.encoding=UnicodeLittle saved the day.</p>
+
+<p>By the way, if you ever want to check your encoding flags just add this to your JRuby script:</p>
+
+<pre><code>require 'java'
+
+java_import java.util.Locale
+java_import java.util.Properties
+java_import java.util.Enumeration
+java_import java.lang.System
+
+{assorted code}
+
+p = System.getProperties();
+keys = p.keys();
+keys.each do |key|
+  value = p.get(key);
+  puts "#{key} : #{value}"
+end
+</code></pre>
+
+<p>With this script, you can print all of your JVM instance flags. Have fun!</p>
+
+				
+<nav class="article-navigation" aria-label="Article navigation" data-navigation-stream="writing">
+	
+	
+	<a class="article-navigation__link article-navigation__link--next" rel="next" href="/opinion/ground_and_cloud/">
+		<span class="article-navigation__direction">Next article</span>
+		<span class="article-navigation__title">An Island and a Cloud.</span>
+	</a>
+	
+</nav>
+
+
+				
+<section class="related-articles" aria-labelledby="related-articles-heading" data-related-stream="writing">
+	<h2 id="related-articles-heading">Related articles</h2>
+	<ul class="related-articles__list">
+		
+		<li class="related-articles__item">
+			<a class="related-articles__link" href="/software-engineering/the-code-does-not-wear-company-colors/">
+				<span class="related-articles__meta">Software Engineering · November 12, 2020</span>
+				<span class="related-articles__title">Code does not wear company colours</span>
+			</a>
+		</li>
+		
+		<li class="related-articles__item">
+			<a class="related-articles__link" href="/software-engineering/finding-wally-in-your-code/">
+				<span class="related-articles__meta">Software Engineering · August 28, 2026</span>
+				<span class="related-articles__title">Are You Still Looking for Wallys in Your Code?</span>
+			</a>
+		</li>
+		
+		<li class="related-articles__item">
+			<a class="related-articles__link" href="/product/avoiding-procrustes-bed/">
+				<span class="related-articles__meta">Product · April 14, 2017</span>
+				<span class="related-articles__title">Procrustean Beds of Product Management</span>
+			</a>
+		</li>
+		
+	</ul>
+</section>
+
+
+				<footer class="page-footer">
+					<div class="footer-separator"></div>
+					
+
+
+<div class="author-content">
+	<p class="author-name">Written by <span itemprop="author">Nuno Valente</span></p>
+	<p class="author-bio"></p>
+</div><!-- ./author-content -->
+					<div class="article-meta">
+	<p class="publish-date">Published <time datetime="2013-02-01T00:00:00+00:00" itemprop="datePublished">February 01, 2013</time></p>
+</div><!-- /.article-meta -->
+
+				</footer><!-- /.footer -->
+				<aside>
+					
+				</aside>
+			</div><!-- /.content -->
+		</div><!-- /.inner-wrap -->
+	</article><!-- ./wrap -->
+</div><!-- /#main -->
+</div>
+
+
+  <footer role="contentinfo" id="site-footer">
+	
+	
+	<nav aria-label="Sections" class="menu bottom-menu">
+		<ul class="footer-nav">
+			
+			
+				<li>
+					<a href="https://directionwithintent.com/software-engineering/">Software Engineering</a>
+				</li>
+			
+				<li>
+					<a href="https://directionwithintent.com/product/">Product</a>
+				</li>
+			
+				<li>
+					<a href="https://directionwithintent.com/opinion/">Opinion</a>
+				</li>
+			
+			
+			<li class="is-feature">
+				<a href="https://directionwithintent.com/bearings/">Bearings</a>
+			</li>
+			
+			
+			
+				<li class="is-archive">
+					<a href="https://directionwithintent.com/mvjournal/">MV Journal</a>
+				</li>
+			
+			<li class="is-archive">
+				<a href="https://directionwithintent.com/writing/">All Writing</a>
+			</li>
+			<li class="is-archive">
+				<a href="https://directionwithintent.com/about/">About</a>
+			</li>
+			<li class="is-feed">
+				<a href="https://directionwithintent.com/atom.xml">RSS</a>
+			</li>
+			
+			<li class="is-feed">
+				<a href="https://directionwithintent.com/bearings/atom.xml">Bearings RSS</a>
+			</li>
+			
+		</ul>
+	</nav><!-- /.bottom-menu -->
+	
+	<p class="copyright">&#169; 2026 <a href="https://directionwithintent.com">Direction With Intent - Think Through. Execute.</a>.</p>
+</footer>
+
+</div>
+
+  </body>
+</html>
