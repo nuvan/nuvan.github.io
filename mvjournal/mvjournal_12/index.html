@@ -119,14 +119,14 @@ var host = "directionwithintent.com";
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Oswald:wght@300;400;700&amp;display=swap">
 
 
-<link rel="stylesheet" href="https://directionwithintent.com/css/main.css?v=5e7f1e7215ba">
+<link rel="stylesheet" href="https://directionwithintent.com/css/main.css?v=542525e75f21">
 
   </head>
 
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     
-<script defer src="https://directionwithintent.com/js/menu.js"></script>
+<script defer src="https://directionwithintent.com/js/menu.js?v=c1958fd9ae3d"></script>
 <script defer src="https://directionwithintent.com/js/header_fader.js"></script>
 <script defer src="https://directionwithintent.com/js/smart-images.js"></script>
 
@@ -174,6 +174,7 @@ var host = "directionwithintent.com";
                       class="js-menu-trigger sliding-menu-button-article white"
                       aria-label="Open menu"
                       aria-controls="slided"
+                      aria-haspopup="dialog"
                       aria-expanded="false">
                 <span aria-hidden="true">&#9776;</span>
               </button>
@@ -184,14 +185,14 @@ var host = "directionwithintent.com";
     </div>
 </header>
 
-<nav id="slided" aria-label="Browse" class="js-menu sliding-menu-content">
+<dialog id="slided" aria-label="Browse" closedby="any" class="js-menu sliding-menu-content">
     <button type="button"
-            class="js-menu-trigger sliding-menu-button menulines-button x2"
+            class="js-menu-close sliding-menu-button menulines-button x2 close"
             aria-label="Close menu"
-            aria-controls="slided"
-            aria-expanded="false">
+            autofocus>
     <span class="menulines white-cross" aria-hidden="true"></span>
     </button>
+  <nav aria-label="Browse">
   <ul class="menu-item">
     
     
@@ -237,9 +238,8 @@ var host = "directionwithintent.com";
       <p class="excerpt">About Nuno Valente and Direction With Intent.</p>
     </li>
   </ul>
-</nav>
-
-<div class="js-menu-screen menu-screen"></div>
+  </nav>
+</dialog>
 
 
 
