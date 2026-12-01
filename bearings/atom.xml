@@ -5,7 +5,7 @@
   <link href="https://directionwithintent.com/bearings/atom.xml" rel="self"/>
   <link href="https://directionwithintent.com/bearings/" rel="alternate" type="text/html"/>
   
-  <updated>2026-11-21T23:27:52+00:00</updated>
+  <updated>2026-12-01T16:35:17+01:00</updated>
   <id>https://directionwithintent.com/bearings/</id>
   <author>
     <name>Nuno Valente</name>
@@ -13,9 +13,20 @@
   </author>
   
   <entry>
-    <title>Bearing from 21 November 2026</title>
+    <title>Bearing from 1 December 2026</title>
+    <link href="https://directionwithintent.com/bearings/125-acm-public-certificates-are/"/>
+    <updated>2026-12-01T16:35:17+01:00</updated>
+    <id>https://directionwithintent.com/bearings/125-acm-public-certificates-are/</id>
+    <content type="html">&lt;p&gt;ACM public certificates are now free as in beer, even when they leave AWS. Exportable public certificates, the ones you take to your own servers along with the private key, no longer carry a charge. Neither do certificates issued through ACM’s ACME endpoint, so Certbot, cert-manager or acme.sh can request and renew them from Amazon Trust Services at no cost.&lt;/p&gt;
+
+&lt;p&gt;The API calls are generous rather than unlimited: each account gets 10,000 export-certificate calls and 30,000 ACME calls a month, then pays $0.50 per 10,000. Most of us will never get near that.&lt;/p&gt;
+</content>
+  </entry>
+  
+  <entry>
+    <title>Bearing from 22 November 2026</title>
     <link href="https://directionwithintent.com/bearings/113-it-is-very-probable/"/>
-    <updated>2026-11-21T23:27:52+00:00</updated>
+    <updated>2026-11-22T00:27:52+01:00</updated>
     <id>https://directionwithintent.com/bearings/113-it-is-very-probable/</id>
     <content type="html">&lt;p&gt;It is very probable that if you ask a frontier model for a custom dropdown, you’ll get a nested div monster with a JavaScript library on top, instead of a plain appearance: base-select. Ask it for any UI at all, and there is a fair chance it arrives in a thick coat of Tailwind utility classes, whether your project uses Tailwind or not. Back in September I wrote about Tailwind being installed over 110 million times a week while its own business struggled because agents were writing the classes for everyone (I suspect not all of those installs were entirely voluntary, so please wink if you are in distress).&lt;/p&gt;
 
@@ -30,7 +41,7 @@
   <entry>
     <title>Bearing from 12 November 2026</title>
     <link href="https://directionwithintent.com/bearings/106-seven-months-after-localstack/"/>
-    <updated>2026-11-12T11:34:51+00:00</updated>
+    <updated>2026-11-12T12:34:51+01:00</updated>
     <id>https://directionwithintent.com/bearings/106-seven-months-after-localstack/</id>
     <content type="html">&lt;p&gt;Seven months after LocalStack archived its Community Edition and put an auth token in front of everyone’s CI, AWS ships AWS Emulator free as in free beer (and, being CC0, free as in speech too).
 The tool was written entirely by our friendly agent bots (see, I’m your friend, and I’d like to survive Skynet), and following the new tradition of “If I’m not writing or reading it, why not Rust?”&lt;/p&gt;
@@ -49,7 +60,7 @@ Telemetry is on by default, so be mindful of it with your CI flow.&lt;/p&gt;
   <entry>
     <title>Bearing from 31 October 2026</title>
     <link href="https://directionwithintent.com/bearings/100-yesterday-we-talked-with/"/>
-    <updated>2026-10-31T12:14:33+00:00</updated>
+    <updated>2026-10-31T13:14:33+01:00</updated>
     <id>https://directionwithintent.com/bearings/100-yesterday-we-talked-with/</id>
     <content type="html">&lt;p&gt;Yesterday we talked with our future AI overlords in heaven, and heaven haiku’d back.&lt;/p&gt;
 
@@ -68,7 +79,7 @@ Telemetry is on by default, so be mindful of it with your CI flow.&lt;/p&gt;
   <entry>
     <title>Bearing from 21 October 2026</title>
     <link href="https://directionwithintent.com/bearings/096-hackers-1995-hack-the/"/>
-    <updated>2026-10-21T22:29:21+01:00</updated>
+    <updated>2026-10-21T23:29:21+02:00</updated>
     <id>https://directionwithintent.com/bearings/096-hackers-1995-hack-the/</id>
     <content type="html">&lt;p&gt;Hackers, 1995: “Hack the Planet!” Good old times.
 OpenAI, present day: “Patch the Planet.”…and here we go again, my friends, with another internet-wide security scare, serious enough to get Japan’s prime minister talking about PHP on X.&lt;/p&gt;
@@ -100,7 +111,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 11 October 2026</title>
     <link href="https://directionwithintent.com/bearings/091-margaret-hamilton-died-on/"/>
-    <updated>2026-10-11T19:35:57+01:00</updated>
+    <updated>2026-10-11T20:35:57+02:00</updated>
     <id>https://directionwithintent.com/bearings/091-margaret-hamilton-died-on/</id>
     <content type="html">&lt;p&gt;Margaret Hamilton died on September 30th, at 90. I call myself a software engineer partly because of her, and so does most of the industry whether we know her name or not.&lt;/p&gt;
 
@@ -115,7 +126,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 9 October 2026</title>
     <link href="https://directionwithintent.com/bearings/088-a-month-after-tailwind/"/>
-    <updated>2026-10-09T18:33:00+01:00</updated>
+    <updated>2026-10-09T19:33:00+02:00</updated>
     <id>https://directionwithintent.com/bearings/088-a-month-after-tailwind/</id>
     <content type="html">&lt;p&gt;A month after Tailwind folded into Shopify, Deno is folding into Cloudflare. Ryan Dahl announced the whole team is going, except this time the runtime itself stops too.&lt;/p&gt;
 
@@ -130,9 +141,9 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   </entry>
   
   <entry>
-    <title>Bearing from 6 October 2026</title>
+    <title>Bearing from 7 October 2026</title>
     <link href="https://directionwithintent.com/bearings/085-mistral-named-its-new/"/>
-    <updated>2026-10-06T23:07:06+01:00</updated>
+    <updated>2026-10-07T00:07:06+02:00</updated>
     <id>https://directionwithintent.com/bearings/085-mistral-named-its-new/</id>
     <content type="html">&lt;p&gt;Mistral named its new frontier model le Chonk. Officially. The paper says Mistral Large 4, the launch page says le Chonk, and there is a cat sitting on it. I love that a European lab shipping a trillion-parameter model refused to pretend naming has to be serious.&lt;/p&gt;
 
@@ -147,7 +158,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 2 October 2026</title>
     <link href="https://directionwithintent.com/bearings/083-kiro-shipped-workflows-you/"/>
-    <updated>2026-10-02T19:32:33+01:00</updated>
+    <updated>2026-10-02T20:32:33+02:00</updated>
     <id>https://directionwithintent.com/bearings/083-kiro-shipped-workflows-you/</id>
     <content type="html">&lt;p&gt;Kiro shipped workflows. You describe the task, the model lays out a graph of agent steps with loops and parallel branches, and the runtime runs it instead of you typing “now review that” every ten minutes.&lt;/p&gt;
 
@@ -164,7 +175,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 23 September 2026</title>
     <link href="https://directionwithintent.com/bearings/081-mr-darios-we-must/"/>
-    <updated>2026-09-23T21:50:37+01:00</updated>
+    <updated>2026-09-23T22:50:37+02:00</updated>
     <id>https://directionwithintent.com/bearings/081-mr-darios-we-must/</id>
     <content type="html">&lt;p&gt;Mr. Dario’s “We Must Pace the Frontier” was published on September 12th, 2026, and was essentially a call for détente in the GenAI battle for supremacy. The document presents catastrophic scenarios where LLM-based agents could take over our information infrastructure in less than a year. Insane.&lt;/p&gt;
 
@@ -195,7 +206,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 18 September 2026</title>
     <link href="https://directionwithintent.com/bearings/074-works-on-my-machine/"/>
-    <updated>2026-09-18T17:11:46+01:00</updated>
+    <updated>2026-09-18T18:11:46+02:00</updated>
     <id>https://directionwithintent.com/bearings/074-works-on-my-machine/</id>
     <content type="html">&lt;p&gt;“Works on my machine” just got a URL you can send to people.&lt;/p&gt;
 
@@ -210,7 +221,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 18 September 2026</title>
     <link href="https://directionwithintent.com/bearings/069-three-days-after-typesafe/"/>
-    <updated>2026-09-18T16:07:29+01:00</updated>
+    <updated>2026-09-18T17:07:29+02:00</updated>
     <id>https://directionwithintent.com/bearings/069-three-days-after-typesafe/</id>
     <content type="html">&lt;p&gt;Three days after TypeSafe put Jev behind a waitlist, we got SemIf in your browser and ready to run.&lt;/p&gt;
 
@@ -229,7 +240,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 16 September 2026</title>
     <link href="https://directionwithintent.com/bearings/065-jevons-noticed-that-making/"/>
-    <updated>2026-09-16T14:06:46+01:00</updated>
+    <updated>2026-09-16T15:06:46+02:00</updated>
     <id>https://directionwithintent.com/bearings/065-jevons-noticed-that-making/</id>
     <content type="html">&lt;p&gt;Jevons noticed that making steam engines more efficient did not cut coal consumption. It raised it. TypeSafe AI named its first model after him, so you know what to expect.&lt;/p&gt;
 
@@ -250,7 +261,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 11 September 2026</title>
     <link href="https://directionwithintent.com/bearings/058-tailwind-css-just-lost/"/>
-    <updated>2026-09-11T16:14:00+01:00</updated>
+    <updated>2026-09-11T17:14:00+02:00</updated>
     <id>https://directionwithintent.com/bearings/058-tailwind-css-just-lost/</id>
     <content type="html">&lt;p&gt;Tailwind CSS just lost its independence. It styles ChatGPT, X, Cloudflare, Reddit and Shopify, it gets installed over 110 million times a week, and as of this week it is a Shopify product.&lt;/p&gt;
 
@@ -265,7 +276,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 5 September 2026</title>
     <link href="https://directionwithintent.com/bearings/053-genai-code-synthesis-deal/"/>
-    <updated>2026-09-05T17:19:41+01:00</updated>
+    <updated>2026-09-05T18:19:41+02:00</updated>
     <id>https://directionwithintent.com/bearings/053-genai-code-synthesis-deal/</id>
     <content type="html">&lt;p&gt;The Humble Bundle team has one of the most amazing deals in recent memory, and this one comes “right on time.” With current GenAI tooling, code synthesis will leave human hands, but Product Engineering will still be within human control. For €27.26, you get 19 O’Reilly Software Design and Architecture titles, including Software Architecture: The Hard Parts, The Software Architect Elevator, Learning Domain-Driven Design, Building Event-Driven Microservices, 2e, Building Evolutionary Architectures, 2e, Mastering API Architecture, Designing Distributed Systems, 2e, and many others. I’ve already gone through a few of these, but I’m going to get my own copies this time.&lt;/p&gt;
 </content>
@@ -274,7 +285,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 1 September 2026</title>
     <link href="https://directionwithintent.com/bearings/051-reviewing-genai-code-changes/"/>
-    <updated>2026-09-01T11:04:35+01:00</updated>
+    <updated>2026-09-01T12:04:35+02:00</updated>
     <id>https://directionwithintent.com/bearings/051-reviewing-genai-code-changes/</id>
     <content type="html">&lt;p&gt;Are you still looking for Wallys in your code?&lt;/p&gt;
 
@@ -289,7 +300,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 14 August 2026</title>
     <link href="https://directionwithintent.com/bearings/043-charity-majors-it-zeitgeist-talk/"/>
-    <updated>2026-08-14T14:10:24+01:00</updated>
+    <updated>2026-08-14T15:10:24+02:00</updated>
     <id>https://directionwithintent.com/bearings/043-charity-majors-it-zeitgeist-talk/</id>
     <content type="html">&lt;p&gt;Can’t recommend enough any conversation with Charity Majors. This one is mostly IT zeitgeist coffee talk but tackles some of my favourite topics atm. Btw, Charity is that front-line commando that you would love to have by your side when those P1s start falling in the dead of the night while you are still dreaming about electric sheep.&lt;/p&gt;
 </content>
@@ -298,7 +309,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 12 August 2026</title>
     <link href="https://directionwithintent.com/bearings/041-html-over-websockets/"/>
-    <updated>2026-08-12T21:02:56+01:00</updated>
+    <updated>2026-08-12T22:02:56+02:00</updated>
     <id>https://directionwithintent.com/bearings/041-html-over-websockets/</id>
     <content type="html">&lt;p&gt;Nice writeup on HTML over WebSockets as an alternative to the JSON API + JS framework SPA approach. Instead of sending JSON and assembling HTML in the browser, the server sends pre-rendered HTML over a persistent WebSocket and the client just places it where it belongs. All rendering logic stays server-side, no API contracts, no client state management. Phoenix LiveView made this popular in 2019, and now there are implementations in Django, Laravel, .NET Blazor, Ruby (Hotwire), and others. The article covers the tradeoffs well: you get real-time bidirectionality and broadcast for free, but you pay with server memory per connection and no offline support.&lt;/p&gt;
 </content>
@@ -307,7 +318,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 5 August 2026</title>
     <link href="https://directionwithintent.com/bearings/029-evernote-750-vms-migration/"/>
-    <updated>2026-08-05T13:33:22+01:00</updated>
+    <updated>2026-08-05T14:33:22+02:00</updated>
     <id>https://directionwithintent.com/bearings/029-evernote-750-vms-migration/</id>
     <content type="html">&lt;p&gt;Fun fact: Evernote had $100M+ ARR in 2017. By 2023 when Bending Spoons acquired it, their user data was stored on 750 manually provisioned VMs on GCP, sharded, with ongoing performance and reliability issues, running a Java 11 monolith. Cloud-native SaaS product from day one btw.&lt;/p&gt;
 </content>
@@ -316,7 +327,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 4 August 2026</title>
     <link href="https://directionwithintent.com/bearings/026-bmw-idrive-spiderman-promo-backlash/"/>
-    <updated>2026-08-04T14:03:53+01:00</updated>
+    <updated>2026-08-04T15:03:53+02:00</updated>
     <id>https://directionwithintent.com/bearings/026-bmw-idrive-spiderman-promo-backlash/</id>
     <content type="html">&lt;p&gt;BMW pushed a Spider-Man promo to millions of dashboards via an over-the-air update, affecting every car running iDrive OS 7 through X. A full-screen banner greets you when you start the car. Remember when Apple “offered” a U2 album and had to make a tool just to remove it? Three years ago a BMW VP said “your car is your last private space.” The software-defined vehicle era is great for digital delivery, but ad-hoc ad delivery like this doesn’t make sense with so many other mechanisms that would actually help drivers and passengers like location based suggestions. Nevertheless, paying for the vehicle and software subscriptions should also allow the user to disable these features.&lt;/p&gt;
 
@@ -327,7 +338,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 4 August 2026</title>
     <link href="https://directionwithintent.com/bearings/024-finops-foundation-cloud-financial-management/"/>
-    <updated>2026-08-04T13:49:26+01:00</updated>
+    <updated>2026-08-04T14:49:26+02:00</updated>
     <id>https://directionwithintent.com/bearings/024-finops-foundation-cloud-financial-management/</id>
     <content type="html">&lt;p&gt;Found out about this one today. The FinOps Foundation is an official non-profit project of the Linux Foundation dedicated to cloud financial management. They offer a learning path from practitioner to professional and engineer levels, plus specialized tracks for AI costs, containers, and SaaS. All major cloud providers (AWS, Azure, GCP) have complementary training on top. It’s becoming the de facto standard for cloud cost management credentials, with the majority of the Fortune 100 adopting it.&lt;/p&gt;
 </content>
@@ -336,7 +347,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 4 August 2026</title>
     <link href="https://directionwithintent.com/bearings/023-hotel-wifi-midnight-blizzard-threat/"/>
-    <updated>2026-08-04T13:25:32+01:00</updated>
+    <updated>2026-08-04T14:25:32+02:00</updated>
     <id>https://directionwithintent.com/bearings/023-hotel-wifi-midnight-blizzard-threat/</id>
     <content type="html">&lt;p&gt;Going on vacation? Pay attention to your hotel Wi-Fi or just avoid it completely, especially in Europe where you don’t pay roaming through the nose. Midnight Blizzard (Russia/SVR) is running a campaign called CaptiveCrunch that compromises hotel and conference Wi-Fi captive portals to deliver malware and steal credentials from travelers. They hijack DNS/HTTP traffic on guest networks to serve fake browser updates (ClickFix) that drop a full-featured Go RAT, plus a PowerShell stealer that grabs browser cookies, M365 SSO tokens, and Wi-Fi creds. They’re also abusing device code auth flows through the same captive portal redirects.&lt;/p&gt;
 </content>
@@ -345,7 +356,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 31 July 2026</title>
     <link href="https://directionwithintent.com/bearings/017-llm-chrome-security-bugs/"/>
-    <updated>2026-07-31T15:47:14+01:00</updated>
+    <updated>2026-07-31T16:47:14+02:00</updated>
     <id>https://directionwithintent.com/bearings/017-llm-chrome-security-bugs/</id>
     <content type="html">&lt;p&gt;GenAI for the good. LLMs finding, triaging, and fixing Chrome security bugs at scale. Last two releases: 1072 security bugs fixed, more than the previous 23 combined. One of them had been hiding in the codebase for 13 years.&lt;/p&gt;
 </content>
@@ -354,7 +365,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 30 July 2026</title>
     <link href="https://directionwithintent.com/bearings/012-mcp-spec-goes-stateless/"/>
-    <updated>2026-07-30T14:55:00+01:00</updated>
+    <updated>2026-07-30T15:55:00+02:00</updated>
     <id>https://directionwithintent.com/bearings/012-mcp-spec-goes-stateless/</id>
     <content type="html">&lt;p&gt;New MCP spec dropped. The big changes:&lt;/p&gt;
 
@@ -369,7 +380,7 @@ Government services in the Netherlands, Denmark, Finland and France went offline
   <entry>
     <title>Bearing from 29 July 2026</title>
     <link href="https://directionwithintent.com/bearings/009-cyberpunk-rainbows-end-librareome/"/>
-    <updated>2026-07-29T15:24:20+01:00</updated>
+    <updated>2026-07-29T16:24:20+02:00</updated>
     <id>https://directionwithintent.com/bearings/009-cyberpunk-rainbows-end-librareome/</id>
     <content type="html">&lt;p&gt;Cyberpunk. What else?&lt;/p&gt;
 
@@ -388,35 +399,6 @@ Government services in the Netherlands, Denmark, Finland and France went offline
 &lt;p&gt;“A novel with one foot in the future.”&lt;/p&gt;
 
 &lt;p&gt;P.S. Read the book.&lt;/p&gt;
-</content>
-  </entry>
-  
-  <entry>
-    <title>Bearing from 11 June 2026</title>
-    <link href="https://directionwithintent.com/bearings/004-traton-genai-hackathon-recap/"/>
-    <updated>2026-06-11T14:16:46+01:00</updated>
-    <id>https://directionwithintent.com/bearings/004-traton-genai-hackathon-recap/</id>
-    <content type="html">&lt;p&gt;This week I was part of the supporting team at a TRATON GenAI Hackathon.&lt;/p&gt;
-
-&lt;p&gt;Two days exploring the usual suspects, Claude, Codex, Kiro, and others, with two goals in mind: produce something we could transport to our day-to-day jobs, and upskill teammates who are only now dropping in, without ever having properly surfed the hype.&lt;/p&gt;
-
-&lt;p&gt;Teams from Sweden, Germany, Portugal, and Brazil came together to freely explore internal systems and unleash their creativity.&lt;/p&gt;
-
-&lt;p&gt;For someone who has already done a few of these, the amazing part is the speed at which we can now produce high-fidelity PoCs, with real use cases, in just two 9-to-5 days. And those days were still sprinkled with group sessions, context switching, and the usual interruptions.&lt;/p&gt;
-
-&lt;p&gt;Last year, in a different setting and context, we pushed the 3-day schedule to the normal extremes these events tend to require. All-nighter, or close to it. Technologies we did not master, or had never properly tried. Tools that were still in the alpha or beta stage. Even then, we already had GenAI-assisted development flows, and I do not think we could have produced an end-to-end case in time without modern development tooling.&lt;/p&gt;
-
-&lt;p&gt;At our GenAI Hackathon, some teams produced end-to-end solutions in less than 8 working hours.&lt;/p&gt;
-
-&lt;p&gt;This was probably the most relaxed hackathon I have ever been involved in. If you do not see what this means for R&amp;amp;D and Innovation work, you are probably not looking closely enough.&lt;/p&gt;
-
-&lt;p&gt;Many will look at this and think: “This should be pretty standard by now. You are late to the game.” Maybe.&lt;/p&gt;
-
-&lt;p&gt;But I think many of us are living in a bubble. There is still a huge crowd outside the loop, just feeling the water temperature. Many are still using these tools without direction and without intent. Others are still too shy to jump in. And that is why promoting these internal events is so important. You’ll easily unlock your company structure ideas, level up your in-house GenAI proficiency, and disseminate knowledge and practices from your experts that you didn’t even know you had.&lt;/p&gt;
-
-&lt;p&gt;P.S. Special props to our Innovation &amp;amp; Engineering Hub teams, especially my Watchdog teammates, for taking home 3 out of 5 wins.&lt;/p&gt;
-
-&lt;p&gt;#GenAI #Hackathon #Innovation #AIToolsForDevelopers #Upskilling&lt;/p&gt;
 </content>
   </entry>
   
