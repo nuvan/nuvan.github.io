@@ -9,7 +9,7 @@
     <link href="https://directionwithintent.com/" rel="alternate" type="text/html"/>
     
     
-    <updated>2026-08-28T00:00:00+02:00</updated>
+    <updated>2026-08-28T00:00:00+01:00</updated>
     
     <id>https://directionwithintent.com/</id>
     <author>
@@ -22,7 +22,7 @@
     <entry>
         <title>Are You Still Looking for Wallys in Your Code?</title>
         <link href="https://directionwithintent.com/software-engineering/finding-wally-in-your-code/"/>
-        <updated>2026-08-28T00:00:00+02:00</updated>
+        <updated>2026-08-28T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/software-engineering/finding-wally-in-your-code</id>
         <author>
 					<name>Nuno Valente</name>
@@ -256,7 +256,7 @@ Then make it prove the case before you convict him.&lt;/p&gt;
     <entry>
         <title>Pondered Kobayashi Maru Decision</title>
         <link href="https://directionwithintent.com/opinion/kobayashi-maru/"/>
-        <updated>2025-12-21T00:00:00+01:00</updated>
+        <updated>2025-12-21T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/opinion/kobayashi-maru</id>
         <author>
 					<name>Nuno Valente</name>
@@ -300,7 +300,7 @@ All of us lost — because in this case, the future was predestined.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;On the other hand the commander class played a different game.&lt;/strong&gt; At the helm of a life boat, 24/7, their actions would steer lives away or nearer to their demise. How the hell can you measure such decision making capabilities? How do you evaluate competence when you have to face unknown unknowns day in and day out?&lt;/p&gt;
 
-&lt;p&gt;The recently deceased Economics Nobel laureate Daniel Kahneman and his also deceased pal Amos Tversky explored this problem with scientific rigor. One of their findings was that you should value &lt;strong&gt;deliberate practice and after-action reviews&lt;/strong&gt;: Expertise in complex environments isn’t just about experience; it’s about quality experience with feedback. Effective leader development requires a form of “critical event training” where thought processes are reviewed and compared to expert models during after-action reviews. Trainee and tenured decision makers should study history and use fictional and past scenarios as low-cost methods for deliberate practice, receiving expert and peer feedback to improve their decision capacity.&lt;/p&gt;
+&lt;p&gt;The recently deceased Economics Nobel laureate Daniel Kahneman spent much of his career, a good part of it with his also deceased pal Amos Tversky, showing with scientific rigor how expert judgement goes wrong. Later, with Gary Klein, he mapped when it goes right: in &lt;a href=&quot;https://doi.org/10.1037/a0016755&quot;&gt;Conditions for Intuitive Expertise: A Failure to Disagree&lt;/a&gt; (2009) they conclude that skilled intuition only develops in environments regular enough to learn from, given enough practice and timely feedback. Expertise in complex environments isn’t just about experience; it’s about quality experience with feedback. My reading is that this calls for &lt;strong&gt;deliberate practice and after-action reviews&lt;/strong&gt;, where thought processes are reviewed and compared with how experts reason. Trainee and tenured decision makers can study history and use fictional and past scenarios as low-cost practice, receiving expert and peer feedback to improve their decision capacity.&lt;/p&gt;
 
 &lt;p&gt;Unfortunately we can’t spend weeks and months evaluating and training every candidate for a position. Only internal candidates can benefit from such a luxury, where mid-management roles often serve as training grounds. Still, even in constrained interview processes, we can extract meaningful data points, if we choose our tools carefully.&lt;/p&gt;
 
@@ -327,7 +327,7 @@ All of us lost — because in this case, the future was predestined.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Research Foundation:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
   &lt;li&gt;
-    &lt;p&gt;Palmer &amp;amp; Campion (1997), Personnel Psychology - &lt;a href=&quot;https://www.academia.edu/105554821/A_Review_of_Structure_in_the_Selection_Interview&quot;&gt;A Review of Structure in the Selection Interview&lt;/a&gt;, state that structure in the employment interview refers to the degree of standardization in interview questions and the scoring of responses. Increasing structure generally results in higher reliability, validity, and legal defensibility.&lt;/p&gt;
+    &lt;p&gt;Campion, Palmer &amp;amp; Campion (1997), Personnel Psychology - &lt;a href=&quot;https://onlinelibrary.wiley.com/doi/10.1111/j.1744-6570.1997.tb00709.x&quot;&gt;A Review of Structure in the Selection Interview&lt;/a&gt;, state that structure in the employment interview refers to the degree of standardization in interview questions and the scoring of responses. Increasing structure generally results in higher reliability, validity, and legal defensibility.&lt;/p&gt;
   &lt;/li&gt;
   &lt;li&gt;
     &lt;p&gt;Schmidt &amp;amp; Hunter (1998) on the Psychological Bulletin - &lt;a href=&quot;https://www.researchgate.net/profile/Frank-Schmidt-2/publication/232564809_The_Validity_and_Utility_of_Selection_Methods_in_Personnel_Psychology/links/53e2938f0cf216e8321e0625/The-Validity-and-Utility-of-Selection-Methods-in-Personnel-Psychology.pdf&quot;&gt;The Validity and Utility of Selection Methods in Personnel Psychology&lt;/a&gt; make the case that selection procedures should be chosen based on their validity for predicting job performance. Methods that lack clear job relevance generally show lower validity.&lt;/p&gt;
@@ -339,11 +339,9 @@ All of us lost — because in this case, the future was predestined.&lt;/p&gt;
 
 &lt;p&gt;Broad meta-analyses in the same time range (McDaniel et al. (1994), Schmidt &amp;amp; Hunter (1998), Levashina, Hartwell, Morgeson &amp;amp; Campion (2014)) consistently show that &lt;strong&gt;structured interviews, work-sample tests, cognitive ability tests, and importantly for us, well-designed situational exercises have high predictive validity&lt;/strong&gt;…&lt;/p&gt;
 
-&lt;p&gt;Kohn &amp;amp; Dipboye (1998) - Journal of Applied Psychology - &lt;a href=&quot;https://www.academia.edu/24629285/The_Effects_of_Interview_Structure_on_Recruiting_Outcomes&quot;&gt;The Effects of Interview Structure on Recruiting Outcomes&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Kohn &amp;amp; Dipboye (1998) - Journal of Applied Social Psychology - &lt;a href=&quot;https://onlinelibrary.wiley.com/doi/10.1111/j.1559-1816.1998.tb01733.x&quot;&gt;The Effects of Interview Structure on Recruiting Outcomes&lt;/a&gt; add a twist: in two laboratory experiments, participants reacted more favourably to unstructured interviews. Candidates may well prefer the format that predicts worse.&lt;/p&gt;
 
-&lt;blockquote&gt;
-  &lt;p&gt;Stress interviews may elicit anxiety-related reactions that are not representative of typical job performance and may unfairly disadvantage certain applicants.&lt;/p&gt;
-&lt;/blockquote&gt;
+&lt;p&gt;Stress interviews carry a risk of their own: they may elicit anxiety-related reactions that are not representative of typical job performance and may unfairly disadvantage certain applicants.&lt;/p&gt;
 
 &lt;p&gt;…but &lt;strong&gt;unstructured interviews, stress interviews, and trick questions do not.&lt;/strong&gt;&lt;/p&gt;
 
@@ -360,13 +358,13 @@ All of us lost — because in this case, the future was predestined.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Supporting Research:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
   &lt;li&gt;
-    &lt;p&gt;Huffcutt &amp;amp; Arthur (1984) - Journal of Applied Psychology - &lt;a href=&quot;https://maamodt.asp.radford.edu/PSYC%20651/Huffcutt%20&amp;amp;%20Arthur%20(1994)%20Interview.pdf&quot;&gt;Hunter and Hunter (1984) validity and utility of alternative predictors of job performance&lt;/a&gt;: Situational interview questions are effective to the extent that they elicit job-related behaviors rather than hypothetical or artificial responses.&lt;/p&gt;
+    &lt;p&gt;Huffcutt &amp;amp; Arthur (1994) - Journal of Applied Psychology - &lt;a href=&quot;https://maamodt.asp.radford.edu/PSYC%20651/Huffcutt%20%26%20Arthur%20%281994%29%20Interview.pdf&quot;&gt;Hunter and Hunter (1984) Revisited: Interview Validity for Entry-Level Jobs&lt;/a&gt;: Situational interview questions are effective to the extent that they elicit job-related behaviors rather than hypothetical or artificial responses.&lt;/p&gt;
   &lt;/li&gt;
   &lt;li&gt;
     &lt;p&gt;Lievens, Peeters &amp;amp; Schollaert (2008) - Journal of Occupational and Organizational Psychology - &lt;a href=&quot;https://www.researchgate.net/publication/228362596_Situational_judgment_tests_A_review_of_recent_research&quot;&gt;Situational judgment tests: A review of recent research&lt;/a&gt;: Situational judgment and simulation-based exercises are particularly useful for assessing complex competencies such as judgment, decision-making, and adaptability as they are expressed in ambiguous work contexts.&lt;/p&gt;
   &lt;/li&gt;
   &lt;li&gt;
-    &lt;p&gt;Weekley &amp;amp; Ployhart (2006) - Personnel Psychology - &lt;a href=&quot;https://www.researchgate.net/publication/278033750_Situational_Judgment_Test&quot;&gt;Situational Judgment Tests&lt;/a&gt;: Simulation exercises allow candidates to demonstrate how they diagnose problems, prioritize information, and respond to changing constraints.&lt;/p&gt;
+    &lt;p&gt;Weekley &amp;amp; Ployhart (eds., 2006) - Lawrence Erlbaum Associates - &lt;a href=&quot;https://api.pageplace.de/preview/DT0400.9781134812424_A23784532/preview-9781134812424_A23784532.pdf&quot;&gt;Situational Judgment Tests: Theory, Measurement, and Application&lt;/a&gt;: Simulation exercises allow candidates to demonstrate how they diagnose problems, prioritize information, and respond to changing constraints.&lt;/p&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
@@ -522,13 +520,15 @@ Kobayashi Maru exercise types are only defensible if:&lt;/p&gt;
 
 &lt;p&gt;In Product R&amp;amp;D, that moment comes more often than we like to admit. Better to observe it deliberately than discover it by accident.&lt;/p&gt;
 
+&lt;p&gt;&lt;em&gt;Bibliographic correction, 1 December 2026: corrected the Campion author list, the Kohn and Dipboye journal, the Huffcutt and Arthur year/title, and the Weekley and Ployhart book attribution. Removed a quotation about stress interviews that was wrongly attributed to Kohn and Dipboye, whose study concerns applicant reactions to interview structure, and replaced a summary attributed to Kahneman and Tversky with the supported finding from Kahneman and Klein (2009). PKD remains a proposed method; these references do not establish the validity or fairness of this particular exercise.&lt;/em&gt;&lt;/p&gt;
+
         </content>
     </entry>
     
     <entry>
         <title>There Are No DevOps Engineers*</title>
         <link href="https://directionwithintent.com/opinion/there-are-no-devops-engineers/"/>
-        <updated>2025-12-08T00:00:00+01:00</updated>
+        <updated>2025-12-08T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/opinion/there-are-no-devops-engineers</id>
         <author>
 					<name>Nuno Valente</name>
@@ -654,7 +654,7 @@ Since there is “Dev” in the name, the individual should also implement Softw
     <entry>
         <title>Learning Path vs Discovery and Exploration</title>
         <link href="https://directionwithintent.com/opinion/learning-path-vs-discovery-exploration/"/>
-        <updated>2024-12-12T00:00:00+01:00</updated>
+        <updated>2024-12-12T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/opinion/learning-path-vs-discovery-exploration</id>
         <author>
 					<name>Nuno Valente</name>
@@ -687,7 +687,7 @@ Since there is “Dev” in the name, the individual should also implement Softw
     <entry>
         <title>MV Journal February 7 - February 21</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_24/"/>
-        <updated>2022-01-23T00:00:00+01:00</updated>
+        <updated>2022-01-23T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_24</id>
         <author>
 					<name>Nuno Valente</name>
@@ -764,7 +764,7 @@ Since there is “Dev” in the name, the individual should also implement Softw
     <entry>
         <title>MV Journal January 24 - February 7</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_23/"/>
-        <updated>2022-01-23T00:00:00+01:00</updated>
+        <updated>2022-01-23T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_23</id>
         <author>
 					<name>Nuno Valente</name>
@@ -827,7 +827,7 @@ Since there is “Dev” in the name, the individual should also implement Softw
     <entry>
         <title>MV Journal January 10 - January 24</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_22/"/>
-        <updated>2022-01-23T00:00:00+01:00</updated>
+        <updated>2022-01-23T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_22</id>
         <author>
 					<name>Nuno Valente</name>
@@ -909,7 +909,7 @@ Significant acquisitions such as this need to pay in the long run. Gamers are th
     <entry>
         <title>MV Journal December 13 - January 10</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_21/"/>
-        <updated>2022-01-09T00:00:00+01:00</updated>
+        <updated>2022-01-09T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_21</id>
         <author>
 					<name>Nuno Valente</name>
@@ -961,11 +961,13 @@ Let add a bit more fuel on those 5G conspiracies, shall we?&lt;/p&gt;
 &lt;p&gt;Don’t get confused with the title. There isn’t a typo.&lt;/p&gt;
 
 &lt;p&gt;The James Webb telescope was one of the most anticipated projects for space exploration. It took nearly ten billion dollars and more than two decades from ideation to deployment.
-January 8th 2022, marked its full deployment in a far earth orbit, specifically in the second Lagrange point, or L2, a whopping 1.5 million kilometres from Earth. For comparison, the Moon is separated from the Earth by 384 400 Kilometres.
+On January 8th 2022, Webb completed its final major deployment when the second primary mirror wing unfolded. It was still travelling towards an orbit around the second Lagrange point, or L2, a whopping 1.5 million kilometres from Earth. For comparison, the Moon is separated from the Earth by 384 400 kilometres.
 With an expected shelf life of fifteen years, there are high expectations for the scientific tool ensemble that travelled on top of an Ariane booster on Christmas day last year.
 Besides replacing the old Hubble telescope, the four shiny instruments within the James Webb telescope shift the current star gazing paradigm reaching new frontiers. The estimated observability improvement is around one hundredfold making it detect fainter signals outside Earth’s reach.
 More details can be found at the &lt;a href=&quot;https://www.jwst.nasa.gov/&quot;&gt;James Webb NASA page&lt;/a&gt;, but the Wikipedia page is also a great source of content about the project.
 Planet X, we are coming for you.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Correction, 1 December 2026: this section originally conflated &lt;a href=&quot;https://www.nasa.gov/news-release/nasas-webb-telescope-reaches-major-milestone-as-mirror-unfolds/&quot;&gt;mirror deployment on 8 January 2022&lt;/a&gt; with &lt;a href=&quot;https://science.nasa.gov/blogs/webb/2022/01/24/orbital-insertion-burn-a-success-webb-arrives-at-l2/&quot;&gt;arrival in orbit around L2 on 24 January 2022&lt;/a&gt;. Webb had not yet arrived at L2 at the time of this issue.&lt;/em&gt;&lt;/p&gt;
 
 &lt;h2 id=&quot;insecurity-ramble&quot;&gt;(In)Security ramble&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;January 9th&lt;/em&gt;&lt;/p&gt;
@@ -1008,7 +1010,7 @@ Obviously, this type of “terrorism” doesn’t solve nor help the cause, but 
     <entry>
         <title>MV Journal November 29 - December 13</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_20/"/>
-        <updated>2021-11-28T00:00:00+01:00</updated>
+        <updated>2021-11-28T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_20</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1109,7 +1111,7 @@ What to do with it? It’s up to you.&lt;/p&gt;
     <entry>
         <title>MV Journal November 15 - November 29</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_19/"/>
-        <updated>2021-11-28T00:00:00+01:00</updated>
+        <updated>2021-11-28T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_19</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1220,7 +1222,7 @@ These types of associations are being called Decentralized Autonomous Organizati
     <entry>
         <title>MV Journal November 2 - November 15</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_18/"/>
-        <updated>2021-11-14T00:00:00+01:00</updated>
+        <updated>2021-11-14T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_18</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1325,7 +1327,7 @@ Nonetheless, if you’re paying taxes in Portugal, you’re paying a part of Web
     <entry>
         <title>MV Journal October 18 - November 2</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_17/"/>
-        <updated>2021-11-01T00:00:00+01:00</updated>
+        <updated>2021-11-01T00:00:00+00:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_17</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1448,7 +1450,7 @@ Just like Tesla’s autopilot seems attainable this decade, I’m also rooting f
     <entry>
         <title>MV Journal October 4 - October 18</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_16/"/>
-        <updated>2021-10-16T00:00:00+02:00</updated>
+        <updated>2021-10-16T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_16</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1561,7 +1563,7 @@ Although there isn’t reliable information about their internal procedures, the
     <entry>
         <title>MV Journal September 20 - October 4</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_15/"/>
-        <updated>2021-10-03T00:00:00+02:00</updated>
+        <updated>2021-10-03T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_15</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1735,7 +1737,7 @@ Assuming that Mr Zuckerberg meant what he said, this is a good move towards the 
     <entry>
         <title>MV Journal September 6 - September 20</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_14/"/>
-        <updated>2021-09-19T00:00:00+02:00</updated>
+        <updated>2021-09-19T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_14</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1867,7 +1869,7 @@ His last attempt in the electric vehicle market failed in 2010 and was still ins
     <entry>
         <title>MV Journal August 23 - September 6</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_13/"/>
-        <updated>2021-09-05T00:00:00+02:00</updated>
+        <updated>2021-09-05T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_13</id>
         <author>
 					<name>Nuno Valente</name>
@@ -1961,7 +1963,7 @@ Not having a Macflurry whenever you want to visit a MacDonalds has become a seve
     <entry>
         <title>MV Journal July 26 - August 23</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_12/"/>
-        <updated>2021-08-22T00:00:00+02:00</updated>
+        <updated>2021-08-22T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_12</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2095,7 +2097,7 @@ Nevertheless, this is the case with so many labels that work both fronts and nee
     <entry>
         <title>MV Journal July 12 - July 26</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_11/"/>
-        <updated>2021-07-11T00:00:00+02:00</updated>
+        <updated>2021-07-11T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_11</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2185,7 +2187,7 @@ We can only see success for SpaceX for the next few years and with the hope of s
     <entry>
         <title>MV Journal June 28 - July 12</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_10/"/>
-        <updated>2021-07-11T00:00:00+02:00</updated>
+        <updated>2021-07-11T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_10</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2272,7 +2274,7 @@ Some companies boast AI similar features such as &lt;a href=&quot;https://www.ou
     <entry>
         <title>MV Journal June 13 - June 28</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_9/"/>
-        <updated>2021-06-24T00:00:00+02:00</updated>
+        <updated>2021-06-24T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_9</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2377,7 +2379,7 @@ At this time, it’s impossible to understand how much he was affected by a cons
     <entry>
         <title>MV Journal May 31 - June 14</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_8/"/>
-        <updated>2021-06-13T00:00:00+02:00</updated>
+        <updated>2021-06-13T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_8</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2465,7 +2467,7 @@ Blue is probably the result of some activist investors who don’t want to sell 
     <entry>
         <title>MV Journal May 17 - May 31</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_7/"/>
-        <updated>2021-05-30T00:00:00+02:00</updated>
+        <updated>2021-05-30T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_7</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2557,7 +2559,7 @@ Nevertheless, Google’s Play Store has the most extensive footprint in the Andr
     <entry>
         <title>MV Journal May 3 - May 17</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_6/"/>
-        <updated>2021-05-16T00:00:00+02:00</updated>
+        <updated>2021-05-16T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_6</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2575,9 +2577,11 @@ Nevertheless, Google’s Play Store has the most extensive footprint in the Andr
 
 &lt;h2 id=&quot;apple-ad-nudge&quot;&gt;Apple Ad Nudge&lt;/h2&gt;
 
-&lt;p&gt;In 2017 Mr Richard Thaler and Mr Cass Sunstein got one of those calls that you can’t miss. Well, to be accurate, Mr Thaler failed to pick up the 4:00 AM call from Sweden, and one can understand, but that is another story.&lt;/p&gt;
+&lt;p&gt;In 2017 Mr Richard Thaler got one of those calls that you can’t miss. Well, to be accurate, Mr Thaler failed to pick up the 4:00 AM call from Sweden, and one can understand, but that is another story.&lt;/p&gt;
 
-&lt;p&gt;The prize in memory of Mr Alfred Nobel rewarded their work on a controversial theory. Nudge, which is also the name of their book about the subject, tells us, among other things, that the power of default options can be a massive driver of policymaking without compromising a citizen agency. While, in fact, we might argue that some defaults might be pernicious when the agent doesn’t know all the options, one can appreciate the benefits of good default options. Take, for instance, the organ donor option in your driver’s licence or medical id card. Inertia will regulate swats of citizens to ignore the choice, and if the default selection is “not allowed”, it is proven that a large proportion of citizens will ignore the alternative even though they might be inclined to take the altruistic choice. Switch the onus of negation to the subject, and you’ll get near the opposite result contributing positively to society in general.&lt;/p&gt;
+&lt;p&gt;The prize in memory of Mr Alfred Nobel rewarded his contributions to behavioural economics. Nudge, also the title of the book he coauthored with Mr Cass Sunstein, tells us, among other things, that the power of default options can be a massive driver of policymaking without compromising a citizen agency. While, in fact, we might argue that some defaults might be pernicious when the agent doesn’t know all the options, one can appreciate the benefits of good default options. Take, for instance, the organ donor option in your driver’s licence or medical id card. Inertia will regulate swats of citizens to ignore the choice, and if the default selection is “not allowed”, it is proven that a large proportion of citizens will ignore the alternative even though they might be inclined to take the altruistic choice. Switch the onus of negation to the subject, and you’ll get near the opposite result contributing positively to society in general.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;Correction, 1 December 2026: the &lt;a href=&quot;https://www.nobelprize.org/prizes/economic-sciences/2017/summary/&quot;&gt;2017 economics prize was awarded to Richard H. Thaler alone&lt;/a&gt;. The original text incorrectly included Cass Sunstein as a fellow recipient.&lt;/em&gt;&lt;/p&gt;
 
 &lt;h3 id=&quot;ios-choices&quot;&gt;iOS Choices&lt;/h3&gt;
 
@@ -2642,7 +2646,7 @@ I would argue that Mr Tegmark could expand those concerns to existing dull techn
     <entry>
         <title>MV Journal April 19 - May 3</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_5/"/>
-        <updated>2021-04-18T00:00:00+02:00</updated>
+        <updated>2021-04-18T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_5</id>
         <author>
 					<name>Nuno Valente</name>
@@ -2764,7 +2768,7 @@ Static assets are cached, but dynamic content is outside of Cloudflare’s contr
     <entry>
         <title>MV Journal April 5 - April 19</title>
         <link href="https://directionwithintent.com/mvjournal/mvjournal_4/"/>
-        <updated>2021-04-18T00:00:00+02:00</updated>
+        <updated>2021-04-18T00:00:00+01:00</updated>
         <id>https://directionwithintent.com/mvjournal/mvjournal_4</id>
         <author>
 					<name>Nuno Valente</name>
