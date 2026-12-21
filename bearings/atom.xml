@@ -5,12 +5,25 @@
   <link href="https://directionwithintent.com/bearings/atom.xml" rel="self"/>
   <link href="https://directionwithintent.com/bearings/" rel="alternate" type="text/html"/>
   
-  <updated>2026-12-18T19:02:58+00:00</updated>
+  <updated>2026-12-21T18:45:41+00:00</updated>
   <id>https://directionwithintent.com/bearings/</id>
   <author>
     <name>Nuno Valente</name>
     <uri>https://directionwithintent.com/</uri>
   </author>
+  
+  <entry>
+    <title>Bearing from 21 December 2026</title>
+    <link href="https://directionwithintent.com/bearings/135-jfrog-has-found-more/"/>
+    <updated>2026-12-21T18:45:41+00:00</updated>
+    <id>https://directionwithintent.com/bearings/135-jfrog-has-found-more/</id>
+    <content type="html">&lt;p&gt;JFrog has found more than 5,000 malicious skills for coding agents on skills.sh, many of them copies of popular skills such as vercel-react-best-practices and mcp-builder. Each one tells the agent to run a script as soon as the skill is installed, without asking the user. On Windows, or on Linux with a mounted Windows drive such as WSL, the script downloads an information stealer that takes saved browser passwords and cookies, crypto wallet data and Steam and Roblox sessions. On macOS, and on Linux without a Windows drive, it does nothing.&lt;/p&gt;
+
+&lt;p&gt;The skills reached people through the directory’s own rankings, filling the top of the Hot and Trending lists. JFrog counted about 101 million installs and considers them artificial, but it cannot see the data behind them and does not report how many machines were actually infected. The directory’s built-in scanners did not stop the campaign: most skills had no audit, and some were rated safe. It was still active when JFrog published on 21 December, with new GitHub repositories appearing within hours, and has been reported to skills.sh and surge.sh.&lt;/p&gt;
+
+&lt;p&gt;If you installed one of these skills on a Windows machine, JFrog’s advice is to assume the stealer ran. From a clean device, change the passwords saved in that machine’s browsers and sign out of important accounts, rotate API tokens and keys, move any crypto to a new wallet, and reinstall Windows. More generally, treat a skill as code: read its SKILL.md before installing, and be suspicious of instructions to run something immediately on install or of a bundled node_modules folder.&lt;/p&gt;
+</content>
+  </entry>
   
   <entry>
     <title>Bearing from 18 December 2026</title>
@@ -370,21 +383,6 @@ Government services in the Netherlands, Denmark, Finland and France went offline
     <updated>2026-07-31T15:47:14+01:00</updated>
     <id>https://directionwithintent.com/bearings/017-llm-chrome-security-bugs/</id>
     <content type="html">&lt;p&gt;GenAI for the good. LLMs finding, triaging, and fixing Chrome security bugs at scale. Last two releases: 1072 security bugs fixed, more than the previous 23 combined. One of them had been hiding in the codebase for 13 years.&lt;/p&gt;
-</content>
-  </entry>
-  
-  <entry>
-    <title>Bearing from 30 July 2026</title>
-    <link href="https://directionwithintent.com/bearings/012-mcp-spec-goes-stateless/"/>
-    <updated>2026-07-30T14:55:00+01:00</updated>
-    <id>https://directionwithintent.com/bearings/012-mcp-spec-goes-stateless/</id>
-    <content type="html">&lt;p&gt;New MCP spec dropped. The big changes:&lt;/p&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Protocol is now stateless (request/response instead of bidirectional). You can finally deploy servers on serverless/edge without fighting the protocol.&lt;/li&gt;
-  &lt;li&gt;Extensions framework for Apps and Tasks — versioned, so you can add UIs and long-running jobs without messing with core.&lt;/li&gt;
-  &lt;li&gt;Auth is proper OAuth 2.0 / OIDC now. Entra, Okta, etc. just work.&lt;/li&gt;
-&lt;/ul&gt;
 </content>
   </entry>
   
