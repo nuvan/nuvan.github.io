@@ -5,12 +5,25 @@
   <link href="https://directionwithintent.com/bearings/atom.xml" rel="self"/>
   <link href="https://directionwithintent.com/bearings/" rel="alternate" type="text/html"/>
   
-  <updated>2026-12-21T18:45:41+00:00</updated>
+  <updated>2026-12-22T23:19:21+00:00</updated>
   <id>https://directionwithintent.com/bearings/</id>
   <author>
     <name>Nuno Valente</name>
     <uri>https://directionwithintent.com/</uri>
   </author>
+  
+  <entry>
+    <title>Bearing from 22 December 2026</title>
+    <link href="https://directionwithintent.com/bearings/137-factory-floor-and-employees/"/>
+    <updated>2026-12-22T23:19:21+00:00</updated>
+    <id>https://directionwithintent.com/bearings/137-factory-floor-and-employees/</id>
+    <content type="html">&lt;p&gt;Factory Floor and Employees as a Service: Claude Managed Agents on Bedrock&lt;/p&gt;
+
+&lt;p&gt;With Claude Managed Agents, now in preview on Amazon Bedrock, AWS rents you the factory floor and provides Employees as a Service. Each session gets a sandbox in your account, with access controls and logging. Anthropic supplies the agent harness and AWS operates it. You configure the instructions, tools and skills, then assign the work.&lt;/p&gt;
+
+&lt;p&gt;You still supervise the employees. Tool calls can run without approval unless you explicitly require it. The preview has no per-session spending limits or built-in checks that the result meets your requirements, so you need to handle those yourself. It is available in 14 Regions, including Frankfurt and Ireland, with charges for Claude tokens and the AWS resources used, but no additional service fee during preview.&lt;/p&gt;
+</content>
+  </entry>
   
   <entry>
     <title>Bearing from 21 December 2026</title>
@@ -374,15 +387,6 @@ Government services in the Netherlands, Denmark, Finland and France went offline
     <updated>2026-08-04T13:25:32+01:00</updated>
     <id>https://directionwithintent.com/bearings/023-hotel-wifi-midnight-blizzard-threat/</id>
     <content type="html">&lt;p&gt;Going on vacation? Pay attention to your hotel Wi-Fi or just avoid it completely, especially in Europe where you don’t pay roaming through the nose. Midnight Blizzard (Russia/SVR) is running a campaign called CaptiveCrunch that compromises hotel and conference Wi-Fi captive portals to deliver malware and steal credentials from travelers. They hijack DNS/HTTP traffic on guest networks to serve fake browser updates (ClickFix) that drop a full-featured Go RAT, plus a PowerShell stealer that grabs browser cookies, M365 SSO tokens, and Wi-Fi creds. They’re also abusing device code auth flows through the same captive portal redirects.&lt;/p&gt;
-</content>
-  </entry>
-  
-  <entry>
-    <title>Bearing from 31 July 2026</title>
-    <link href="https://directionwithintent.com/bearings/017-llm-chrome-security-bugs/"/>
-    <updated>2026-07-31T15:47:14+01:00</updated>
-    <id>https://directionwithintent.com/bearings/017-llm-chrome-security-bugs/</id>
-    <content type="html">&lt;p&gt;GenAI for the good. LLMs finding, triaging, and fixing Chrome security bugs at scale. Last two releases: 1072 security bugs fixed, more than the previous 23 combined. One of them had been hiding in the codebase for 13 years.&lt;/p&gt;
 </content>
   </entry>
   
